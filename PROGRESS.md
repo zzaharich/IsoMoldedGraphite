@@ -16,6 +16,12 @@
 4. Налаштування → Постійні посилання → власна структура `/blog/%postname%/`.
 5. Після цього — етап 2 · Дизайн.
 
+## Де що лежить
+- Контент-план (Claude Sheet): https://claude.ai/artifact/SJPnd5g89whW8dNBwYaHrw — вкладки Сторінки · Грейди · Блог · Фото
+- Дошка плану (Whiteboard): https://claude.ai/artifact/FWAfwcEjmJJGjSHGzvke56
+- Репозиторій теми: https://github.com/zzaharich/IsoMoldedGraphite (корінь = wp-content/themes/isomolded)
+- Сайт локально: WordPress Studio, ~/Studio/isomoldedgraphite
+
 ## Зроблено
 - [x] Сайт `isomoldedgraphite` у WordPress Studio (WP 7.2)
 - [x] Репозиторій IsoMoldedGraphite склоновано в `wp-content/themes/isomolded`
@@ -43,7 +49,7 @@
 - Шаблон сторінки категорії: інтро → чому цей графіт → фото → що це → таблиця грейдів → очищення/кастом →
   розміри → застосування → порівняння з іншими типами → обробка за кресленням → FAQ → RFQ.
 
-- Власна серія грейдів: IMG-[тип][мін. щільність×100][зерно], напр. IMG-I91U.
+- Власна серія грейдів: IMS-[тип][мін. щільність×100][зерно], напр. IMS-I91U (IMS = IsoMolded Specialty; IMG відкинули — читається як «image»).
   Тип I/M/E/V; зерно U ≤10 µm, F ≤50 µm, M ≈0.8 мм, C ≥2 мм. 15 грейдів Great Wall; CNG — резерв, не публікуємо.
 - Vibrated: беремо VSK від Great Wall (VGK з GraphiteCentral прибрали).
 - Фото: на розробці — фото Great Wall (з водяним знаком) як плейсхолдери; перед запуском заміна на чисті.
